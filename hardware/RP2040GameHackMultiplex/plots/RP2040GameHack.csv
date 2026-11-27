@@ -1,0 +1,19 @@
+Designator,Comment,Footprint,Qty,JLCPCB Part#(optional)
+"C1,C5,C6,C7,C9,C11,C12,C13,C14,C15",0.1µF,Capacitor_SMD:C_0402_1005Metric,10,C307331
+"C2,C3",30pF,Capacitor_SMD:C_0603_1608Metric,2,C1658
+"C8,C10, C16",1µF,Capacitor_SMD:C_0402_1005Metric,3,C52923
+C17,22u 0805 ,Capacitor_SMD:C_0805_2012Metric,1,C45783
+"J1,J2,J4,J5",Conn_01x04_Pin,Connector_JST:JST_EH_B4B-EH-A_1x04_P2.50mm_Vertical,4,
+J6,AudioJack3,Connector_Audio:Jack_3.5mm_CUI_SJ-3523-SMT_Horizontal,1,
+"R1,R5",10k,Resistor_SMD:R_0402_1005Metric,2,C25744
+"R2,R6",1k,Resistor_SMD:R_0402_1005Metric,2,C11702
+"R3,R8",220,Resistor_SMD:R_0603_1608Metric,2,C22962
+"R4,R7",27,Resistor_SMD:R_0402_1005Metric,2,C100353
+S1,B3U-1000P,digikey-footprints:Switch_Tactile_SMD_B3U-1000P,1,
+TP1,reset,TestPoint:TestPoint_Pad_D1.0mm,1,
+TP2,reset GND,TestPoint:TestPoint_Pad_D1.0mm,1,
+U1,W25Q128JVS,Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm,1,C97521
+U3,RP2040,Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias,1,C2040
+U4,TLV76733DRVR,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm_ThermalVias,1,C2848334
+U5,74HC4051,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,1,C2943297
+Y1,YXC X322512MSB4SI,Crystal:Crystal_SMD_5032-4Pin_5.0x3.2mm,1,C9002
